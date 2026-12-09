@@ -15,3 +15,5 @@
 
 ## Synthèse partielle
 *(Résumer en 3-4 lignes ce que vous retenez pour la suite du projet).*
+
+*testttt*
