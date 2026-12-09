@@ -1,0 +1,51 @@
+site_name: PDR - Manipulateur Mobile
+site_description: Synthèse bibliographique, proposition d'action et planning
+theme:
+  name: material
+  language: fr
+  palette:
+    - scheme: default
+      primary: blue grey
+      toggle:
+        icon: material/brightness-7
+        name: Passer en mode sombre
+    - scheme: slate
+      primary: blue grey
+      toggle:
+        icon: material/brightness-4
+        name: Passer en mode clair
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+markdown_extensions:
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - admonition
+  - tables
+
+extra_javascript:
+  - javascripts/mathjax.js
+  - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Accueil: index.md
+  - Motivations:
+      - Questions de recherche: motivation/questions.md
+      - Architecture et modélisation du système : motivation/reponse_question_1.md
+      - Coordination bras-base et redondance cinématique : motivation/reponse_question_2.md
+      - Planification dynamique : motivation/reponse_question_3.md
+      - Référence bibliographique : motivation/reference_bibliographique.md
+  - Proposition d'action: proposition_action.md
+  - Planning : planning.md
